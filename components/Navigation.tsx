@@ -32,7 +32,7 @@ const Navigation = () => {
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-transparent'
+        scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-white'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -100,7 +100,7 @@ const Navigation = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-white/98 backdrop-blur-md border-t border-premium-light shadow-lg"
+            className="md:hidden bg-white/98 backdrop-blur-md border-t border-gray-200 shadow-lg"
           >
             <div className="px-4 py-6 space-y-4">
               {navItems.map((item, index) => (
@@ -116,7 +116,7 @@ const Navigation = () => {
                     className={`block px-4 py-3 rounded-lg text-lg font-medium transition-colors ${
                       pathname === item.href
                         ? 'text-premium-blue bg-premium-blue/10'
-                        : 'text-premium-white hover:text-premium-blue hover:bg-premium-blue/5'
+                        : 'text-premium-black hover:text-premium-blue hover:bg-premium-blue/5'
                     }`}
                   >
                     {item.label}
@@ -145,4 +145,3 @@ const Navigation = () => {
 }
 
 export default Navigation
-
